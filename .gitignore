@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Local trash / backups (not part of the site)
+_to_delete/
